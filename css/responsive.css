@@ -1,0 +1,316 @@
+/* ==========================================================================
+   AARADH ENTERPRISE — Responsive Overrides
+   Mobile (≤575.98px), Tablet (576px–991.98px), Overflow & Touch Usability
+   ========================================================================== */
+
+/* Safe horizontal overflow guard (preserves position: sticky) */
+html,
+body {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.hero-svg,
+.about-svg {
+  display: block;
+  width: 100%;
+}
+
+.footer-links a,
+.contact-highlight a,
+.info-card p,
+.policy-section p {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Navbar CTA button (replaces invalid Bootstrap .w-lg-auto) */
+.nav-cta-btn {
+  width: 100%;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (min-width: 992px) {
+  .nav-cta-btn {
+    width: auto;
+    min-height: auto;
+  }
+}
+
+.navbar-toggler {
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Disable sticky hover lifts on touch devices */
+@media (hover: none) {
+  .service-card:hover,
+  .mv-card:hover,
+  .info-card:hover,
+  .intro-visual-card:hover,
+  .process-card:hover,
+  .pillar-item:hover,
+  .btn:hover {
+    transform: none;
+  }
+
+  .service-card:hover::before,
+  .mv-card:hover::before {
+    transform: scaleX(0);
+  }
+}
+
+/* Tablet View (≤991.98px) */
+@media (max-width: 991.98px) {
+  html {
+    scroll-padding-top: 76px;
+  }
+
+  .site-navbar .navbar-collapse {
+    margin-top: 0.85rem;
+    padding: 0.75rem 0 0.25rem;
+    border-top: 1px solid var(--color-border);
+  }
+
+  .site-navbar .nav-link {
+    padding: 0.65rem 0.25rem;
+    min-height: 44px;
+    display: flex;
+    align-items: center;
+  }
+
+  .hero-section {
+    padding: 3.5rem 0 3.25rem;
+  }
+
+  .hero-visual-wrap {
+    margin-top: 1rem;
+  }
+
+  .hero-svg {
+    max-width: 480px;
+  }
+
+  .page-header {
+    padding: 3.5rem 0 3rem;
+  }
+
+  .about-section,
+  .intro-section,
+  .mission-vision-section,
+  .services-section,
+  .process-section,
+  .contact-main-section {
+    padding: 4rem 0;
+  }
+
+  .cta-section {
+    padding: 3.5rem 0 4rem;
+  }
+
+  .service-card,
+  .mv-card {
+    padding: 1.75rem;
+  }
+
+  .contact-form-card,
+  .policy-card {
+    padding: 2rem 1.75rem;
+  }
+
+  .toc-card {
+    position: static;
+    margin-bottom: 1.5rem;
+    padding: 1.25rem;
+  }
+
+  .toc-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.25rem 0.75rem;
+  }
+
+  /* Prevent iOS Safari auto-zoom on input focus */
+  .form-control,
+  .form-select,
+  textarea.form-control {
+    font-size: 16px;
+  }
+}
+
+/* Mobile View (≤575.98px) */
+@media (max-width: 575.98px) {
+  .container {
+    padding-left: 1.15rem;
+    padding-right: 1.15rem;
+  }
+
+  .brand-primary {
+    font-size: 1.06rem;
+    letter-spacing: 0.05em;
+  }
+
+  .brand-secondary {
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+  }
+
+  .brand-wordmark {
+    gap: 0.32rem;
+  }
+
+  .hero-section {
+    padding: 2.75rem 0;
+  }
+
+  .hero-badge {
+    font-size: 0.75rem;
+    padding: 0.36rem 0.8rem;
+    margin-bottom: 1.1rem;
+  }
+
+  .hero-title,
+  .page-title {
+    font-size: clamp(1.75rem, 7.2vw, 2.2rem);
+    line-height: 1.18;
+  }
+
+  .hero-subtitle,
+  .page-lead {
+    font-size: 0.96rem;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+  }
+
+  .hero-section .btn,
+  .cta-card .btn {
+    width: 100%;
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero-meta {
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 1.75rem;
+    padding-top: 1.25rem;
+  }
+
+  .about-section,
+  .intro-section,
+  .mission-vision-section,
+  .services-section,
+  .process-section,
+  .contact-main-section,
+  .policy-wrapper {
+    padding: 3rem 0;
+  }
+
+  .service-card,
+  .mv-card,
+  .process-card,
+  .contact-form-card,
+  .policy-card {
+    padding: 1.5rem 1.25rem;
+    border-radius: 1rem;
+  }
+
+  .intro-visual-card {
+    padding: 1.1rem;
+    border-radius: 1rem;
+  }
+
+  .info-card {
+    padding: 1.15rem;
+    gap: 0.85rem;
+  }
+
+  .info-icon-box {
+    width: 44px;
+    height: 44px;
+    font-size: 1.2rem;
+  }
+
+  .cta-section {
+    padding: 1.5rem 0 3.25rem;
+  }
+
+  .cta-card {
+    padding: 2.35rem 1.25rem;
+    border-radius: 1.25rem;
+  }
+
+  .cta-card h2 {
+    font-size: 1.55rem;
+  }
+
+  .cta-card p {
+    font-size: 0.94rem;
+  }
+
+  .toc-list {
+    grid-template-columns: 1fr;
+  }
+
+  .toc-list a {
+    padding: 0.45rem 0.6rem;
+    min-height: 40px;
+    display: flex;
+    align-items: center;
+  }
+
+  .contact-highlight {
+    padding: 1.15rem;
+  }
+
+  .site-footer {
+    padding: 3rem 0 1.75rem;
+  }
+
+  .footer-links a {
+    padding: 0.2rem 0;
+  }
+
+  .footer-bottom {
+    text-align: center;
+  }
+}
+
+/* Extra-small screens (≤380px) */
+@media (max-width: 380px) {
+  .brand-primary {
+    font-size: 0.95rem;
+  }
+
+  .brand-secondary {
+    font-size: 0.64rem;
+    letter-spacing: 0.13em;
+  }
+
+  .service-card h3,
+  .mv-card h3 {
+    font-size: 1.15rem;
+  }
+
+  .policy-divider-banner {
+    padding: 0.75rem 1rem;
+  }
+
+  .policy-divider-banner h2 {
+    font-size: 1.1rem;
+  }
+}
